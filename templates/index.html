@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализ тональности</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1 class="title">Анализ тональности</h1>
+        <p class="subtitle">Введите отзыв — система определит его тональность</p>
+
+        <div class="form-group">
+            <textarea
+                id="review-input"
+                placeholder="Введите ваш отзыв..."
+                rows="6"
+                maxlength="2000"
+            ></textarea>
+        </div>
+
+        <button id="analyze-btn" onclick="analyzeReview()">
+            Определить тональность
+        </button>
+
+        <div id="result-box" class="result-box hidden">
+            <div class="result-label" id="result-label"></div>
+            <div class="result-confidence" id="result-confidence"></div>
+        </div>
+
+        <p class="hint">Нажмите Ctrl+Enter для быстрой отправки</p>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
